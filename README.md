@@ -2,9 +2,10 @@
 
 Open compliance dataset auditing **41 direct-to-consumer (DTC) electric bikes** against **UL 2849 / UL 2271 / EN 15194** electrical safety standards, **12 US, UK, EU & Australian street-legal rulebooks**, and **14 e-bike theft insurer mandatory lock policies (9 ART-2/3/4 & Sold Secure Gold/Diamond certified locks)**.
 
-> **Want an instant PASS / FAIL road-legality or insurance claim-void verdict for your exact e-bike?**
+> **Want an instant PASS / FAIL road-legality or insurance claim-void verdict for your exact e-bike or European e-scooter?**
 > - Road & UL 2849 Checker: **[StreetLegalEBike Compliance & UL 2849 Checker](https://ebike-legal.web-tools-box.com/)**
 > - Theft Insurance Lock Checker: **[English (`/insurance-locks/`)](https://ebike-legal.web-tools-box.com/insurance-locks/)** · **[Dutch ART-2 & Insteekketting (`/nl/verzekering-slot/`)](https://ebike-legal.web-tools-box.com/nl/verzekering-slot/)** · **[German EUR 49 Invoice (`/de/versicherung-schloss/`)](https://ebike-legal.web-tools-box.com/de/versicherung-schloss/)** · **[French FUB 2-Roues (`/fr/assurance-antivol/`)](https://ebike-legal.web-tools-box.com/fr/assurance-antivol/)**
+> - 2027 European E-Scooter KBA ABE / Spain DGT VMP / NL RDW Checker: **[English (`/escooters/`)](https://ebike-legal.web-tools-box.com/escooters/)** · **[Deutsch ABE (`/de/e-scooter-zulassung-abe/`)](https://ebike-legal.web-tools-box.com/de/e-scooter-zulassung-abe/)** · **[Español DGT 2027 (`/es/patinetes-electricos-dgt-certificado-vmp/`)](https://ebike-legal.web-tools-box.com/es/patinetes-electricos-dgt-certificado-vmp/)** · **[Nederlands RDW (`/nl/elektrische-step-rdw-wetgeving/`)](https://ebike-legal.web-tools-box.com/nl/elektrische-step-rdw-wetgeving/)** · **[Français EDPM (`/fr/trottinette-electrique-edpm-assurance/`)](https://ebike-legal.web-tools-box.com/fr/trottinette-electrique-edpm-assurance/)**
 
 ## Dataset Files
 
