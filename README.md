@@ -85,4 +85,4 @@ Many low-cost e-bike listings advertise *"UL-certified battery cells"*, *"UL-tes
 
 Compliance data is compiled from published manufacturer specifications, NRTL certification directories, and statutory texts for informational purposes only — not legal advice. Always confirm local ordinances and frame/battery certification labels before riding or storing an e-bike indoors.
 
-MIT License. Last synced: `2026-12-21`.
+MIT License. Last synced: `2026-12-22`.
