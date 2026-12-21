@@ -1,6 +1,6 @@
 # E-Bike UL 2849 & Street-Legal Compliance Matrix
 
-Open compliance dataset auditing **37 direct-to-consumer (DTC) electric bikes** against **UL 2849 / UL 2271 / EN 15194** electrical safety standards and street-legal motor, throttle, and speed-unlock laws across **12 US, UK, EU, and Australian jurisdictions**.
+Open compliance dataset auditing **39 direct-to-consumer (DTC) electric bikes** against **UL 2849 / UL 2271 / EN 15194** electrical safety standards and street-legal motor, throttle, and speed-unlock laws across **12 US, UK, EU, and Australian jurisdictions**.
 
 > **Want an instant PASS / FAIL verdict for your exact city and bike model?**
 > Run the interactive **[StreetLegalEBike Compliance & UL 2849 Checker](https://ebike-legal.web-tools-box.com/)** (free, zero sign-up, runs in your browser).
@@ -9,7 +9,7 @@ Open compliance dataset auditing **37 direct-to-consumer (DTC) electric bikes** 
 
 | File | Description |
 |---|---|
-| [`bikes-compliance.json`](./bikes-compliance.json) / [`bikes-compliance.csv`](./bikes-compliance.csv) | 37 audited DTC e-bikes (Tenways, Velotric, Aventon, Fiido, Lectric, Himiway, Engwe, ADO, and more) with NRTL lab verification, EN 15194 status, US/EU motor wattage & throttle specs |
+| [`bikes-compliance.json`](./bikes-compliance.json) / [`bikes-compliance.csv`](./bikes-compliance.csv) | 39 audited DTC e-bikes (Tenways, Velotric, Aventon, Fiido, Lectric, Himiway, Engwe, ADO, and more) with NRTL lab verification, EN 15194 status, US/EU motor wattage & throttle specs |
 | [`jurisdictions-rules.json`](./jurisdictions-rules.json) / [`jurisdictions-rules.csv`](./jurisdictions-rules.csv) | 12 regional rulebooks (NYC Local Law 39, California AB 1774 / SB 1271, UK EAPC, Germany StVZO, Netherlands Rollerbank, France VAE, Sweden/Finland, Australia, and US states) |
 
 ## Exposing the `"UL-Certified Cells"` Weasel-Word Trap
@@ -37,7 +37,7 @@ Many low-cost e-bike listings advertise *"UL-certified battery cells"*, *"UL-tes
 | [Sweden & Finland](https://ebike-legal.web-tools-box.com/laws/sweden-finland/) | `EU` | Sweden: Transportstyrelsen (Lag om vägtrafikdefinitioner); Finland: Traficom Ajoneuvolaki & Liikennevakuutuslaki | 250W | 15.5 mph / 25 km/h | No | Yes |
 | [Australia](https://ebike-legal.web-tools-box.com/laws/australia/) | `AU` | NSW Gas and Electricity (Consumer Safety) Reg; NSW Road Rules 2014; EN 15194 / AS 15194 | 250W | 15.5 mph / 25 km/h | Yes | Yes |
 
-## Audited E-Bike Compliance Table (37 Models)
+## Audited E-Bike Compliance Table (39 Models)
 
 | Model | UL 2849 Certification (Lab) | EN 15194 | US Spec | EU Spec | Throttle |
 |---|---|---|---|---|---|
@@ -78,6 +78,8 @@ Many low-cost e-bike listings advertise *"UL-certified battery cells"*, *"UL-tes
 | [Ouxi V20 Fatbike](https://ebike-legal.web-tools-box.com/bike/ouxi-v20/) | No US UL 2849 — High NL/BE/DE Police Rollerbank & Throttle Risk (None Verified for UL 2849 (CE self-declaration only; frequent grey-market 750W/unlocked batches in NL & BE)) | No | 750W / Off-Road / Unlocked 28+ mph | 250W / 25 km/h | full_28 |
 | [Rad Power RadRunner 3 Plus](https://ebike-legal.web-tools-box.com/bike/rad-power-radrunner-3-plus/) | Verified Full-System UL 2849 + UL 2271 SafeShield Battery (US) (UL 2849 & UL 2271 Certified (SafeShield thermal-barrier potted battery pack; US-only after EU exit)) | No | 750W / Class 2 (Switchable to Class 1) | 750W / 32 km/h | full_20 |
 | [Rad Power RadExpand 5 Plus](https://ebike-legal.web-tools-box.com/bike/rad-power-radexpand-5-plus/) | Verified Full-System UL 2849 + UL 2271 SafeShield Battery (US) (UL 2849 & UL 2271 Certified (SafeShield thermal-barrier battery; North America only after EU exit)) | No | 750W / Class 2 (Switchable to Class 1) | 750W / 32 km/h | full_20 |
+| [QMWheel V20 Pro](https://ebike-legal.web-tools-box.com/bike/qmwheel-v20-pro/) | No US UL 2849 — 250W Sticker on 750W-Capable Hardware (RTL Nieuws 2024) (None Verified (CE self-declaration only; no NRTL UL 2849 listing and no published EN 15194 test report)) | No | 750W / Not officially sold in the US (grey-import 750W / 28 mph) | 250W / 25 km/h | full_28 |
+| [Knaap AMS](https://ebike-legal.web-tools-box.com/bike/knaap-ams/) | EU EPAC Spec (250W / 25 km/h / No Throttle) — No US UL 2849 (Dutch-brand CE / EN 15194 EPAC declaration (Amsterdam); no NRTL UL 2849 listing — not sold in the US) | Yes | 250W / Not sold in the US (EU 250W EPAC spec) | 250W / 25 km/h | none |
 
 ## Disclaimer & License
 
