@@ -1,16 +1,19 @@
-# E-Bike UL 2849 & Street-Legal Compliance Matrix
+# E-Bike UL 2849, Street-Legal & Theft Insurance Lock Matrix
 
-Open compliance dataset auditing **41 direct-to-consumer (DTC) electric bikes** against **UL 2849 / UL 2271 / EN 15194** electrical safety standards and street-legal motor, throttle, and speed-unlock laws across **12 US, UK, EU, and Australian jurisdictions**.
+Open compliance dataset auditing **41 direct-to-consumer (DTC) electric bikes** against **UL 2849 / UL 2271 / EN 15194** electrical safety standards, **12 US, UK, EU & Australian street-legal rulebooks**, and **14 e-bike theft insurer mandatory lock policies (9 ART-2/3/4 & Sold Secure Gold/Diamond certified locks)**.
 
-> **Want an instant PASS / FAIL verdict for your exact city and bike model?**
-> Run the interactive **[StreetLegalEBike Compliance & UL 2849 Checker](https://ebike-legal.web-tools-box.com/)** (free, zero sign-up, runs in your browser).
+> **Want an instant PASS / FAIL road-legality or insurance claim-void verdict for your exact e-bike?**
+> - Road & UL 2849 Checker: **[StreetLegalEBike Compliance & UL 2849 Checker](https://ebike-legal.web-tools-box.com/)**
+> - Theft Insurance Lock Checker: **[English (`/insurance-locks/`)](https://ebike-legal.web-tools-box.com/insurance-locks/)** · **[Dutch ART-2 & Insteekketting (`/nl/verzekering-slot/`)](https://ebike-legal.web-tools-box.com/nl/verzekering-slot/)** · **[German EUR 49 Invoice (`/de/versicherung-schloss/`)](https://ebike-legal.web-tools-box.com/de/versicherung-schloss/)** · **[French FUB 2-Roues (`/fr/assurance-antivol/`)](https://ebike-legal.web-tools-box.com/fr/assurance-antivol/)**
 
 ## Dataset Files
 
 | File | Description |
 |---|---|
-| [`bikes-compliance.json`](./bikes-compliance.json) / [`bikes-compliance.csv`](./bikes-compliance.csv) | 41 audited DTC e-bikes (Tenways, Velotric, Aventon, Fiido, Lectric, Himiway, Engwe, ADO, and more) with NRTL lab verification, EN 15194 status, US/EU motor wattage & throttle specs |
+| [`bikes-compliance.json`](./bikes-compliance.json) / [`bikes-compliance.csv`](./bikes-compliance.csv) | 41 audited DTC e-bikes (Tenways, Velotric, Aventon, Fiido, Lectric, Himiway, Engwe, Ouxi, QMWheel, Phatfour, Brekr, Knaap, and more) with NRTL lab verification, EN 15194 status, US/EU motor wattage & throttle specs |
 | [`jurisdictions-rules.json`](./jurisdictions-rules.json) / [`jurisdictions-rules.csv`](./jurisdictions-rules.csv) | 12 regional rulebooks (NYC Local Law 39, California AB 1774 / SB 1271, UK EAPC, Germany StVZO, Netherlands Rollerbank, France VAE, Sweden/Finland, Australia, and US states) |
+| [`insurers-lock-rules.json`](./insurers-lock-rules.json) / [`insurers-lock-rules.csv`](./insurers-lock-rules.csv) | 14 NL, UK, DE, FR & US insurer theft-claim lock mandates (Dutch 2nd independent ART-2 vs banned plug-in chains, UK Sold Secure Gold £1,500 RRP threshold, German EUR 49 invoice rule, French FUB 2-Roues + FNUCI Bicycode) |
+| [`certified-locks.csv`](./certified-locks.csv) | 9 ART-2/3/4, Sold Secure Gold/Diamond, VdS & FUB 2-Roues locks including ceramic/graphene anti-angle-grinder U-locks (Litelok X1/X3, Hiplok D1000/DX1000) |
 
 ## Exposing the `"UL-Certified Cells"` Weasel-Word Trap
 
@@ -19,6 +22,41 @@ Many low-cost e-bike listings advertise *"UL-certified battery cells"*, *"UL-tes
 - Read the full forensic breakdown: [Fake UL 2849 Weasel Words Explained](https://ebike-legal.web-tools-box.com/guides/fake-ul-2849-weasel-words/)
 - EU/UK enforcement guide: [Netherlands & UK Fatbike Dynamometer Crackdown](https://ebike-legal.web-tools-box.com/guides/netherlands-uk-fatbike-dynamometer-crackdown/)
 - Insurance & liability guide: [750W Speed Unlock & Insurance Denial Risks](https://ebike-legal.web-tools-box.com/guides/750w-speed-unlock-insurance-denial/)
+
+## Theft Insurance Mandatory Lock Rules (14 Insurers Audited)
+
+Over 30% of denied European & UK e-bike theft claims fail on a technical lock exclusion—such as clicking a plug-in chain (*insteekketting*) into a Dutch ring lock instead of carrying a 2nd independent ART-2 lock ([check NL rules](https://ebike-legal.web-tools-box.com/nl/verzekering-slot/)), or using a Sold Secure Silver lock on an e-bike whose undiscounted RRP exceeds £1,500 ([check UK/EU/US rules](https://ebike-legal.web-tools-box.com/insurance-locks/)).
+
+| Insurer | Market | Primary Lock Mandate | Policy Fine-Print & 0%-Payout Trap |
+|---|---|---|---|
+| [ENRA (NL E-Bike & Fatbike)](https://ebike-legal.web-tools-box.com/nl/verzekering-slot/) | `NL` | 2x Indep. ART-2 (No Plug-In Chain) | ENRA mandates a primary ART-2 ring lock PLUS a 2nd independent ART-2 lock anchored to a fixed object (plug-in insteekketting chains are rejected = 0% payout). Fatbikes and e-bikes ≥€4,500 require an active Kiwa SCM GPS tracker. |
+| [Kingpolis (NL Doorlopend)](https://ebike-legal.web-tools-box.com/nl/verzekering-slot/) | `NL` | 2x Indep. ART-2 (No Plug-In Chain) | Kingpolis enforces two independent ART-2 certified locks (anchoring the frame to the fixed world) on e-bikes; plug-in ring-lock chains do NOT count as a second lock. E-bikes ≥€4,500 & accepted fatbike tiers require Kiwa SCM track & trace. |
+| [ANWB Fietsverzekering (Unigarant)](https://ebike-legal.web-tools-box.com/nl/verzekering-slot/) | `NL` | 2x Indep. ART-2 (No Plug-In Chain) | ANWB (underwritten by Unigarant) mandates a 2nd independent ART-2 lock securing the e-bike to a fixed object (insteekketting rejected), all original keys (at least one showing wear marks), and Kiwa SCM GPS above €4,500 or on Connected fatbike policies. |
+| [Unigarant/Centraal Beheer (NL)](https://ebike-legal.web-tools-box.com/nl/verzekering-slot/) | `NL` | 2x Indep. ART-2 (No Plug-In Chain) | Unigarant & Centraal Beheer require two independent ART-2 locks (key numbers recorded on policy), anchoring to a fixed object, zero speed-tuning (>25 km/h = 0% payout), and active Kiwa SCM tracking on fatbike/€4,500+ policies. |
+| [Bikmo (UK Cycle Insurance)](https://ebike-legal.web-tools-box.com/insurance-locks/) | `UK` | Sold Secure Gold | Bikmo grades locks strictly against your e-bike's undiscounted as-new RRP: £251–£1,500 requires Sold Secure Silver; ANY bike over £1,500 (£1,501+ including accessories) requires Sold Secure Gold or Diamond locked through the frame to an immovable object. |
+| [Laka (UK Collective Insurance)](https://ebike-legal.web-tools-box.com/insurance-locks/) | `UK` | Sold Secure Gold | Laka UK mandates at least a Sold Secure Gold (or Sold Secure Diamond) lock across insured e-bikes, securing the frame to an immovable object whenever unattended away from home—plus proof of lock ownership (receipt or photo). |
+| [Pedalsure (UK)](https://ebike-legal.web-tools-box.com/insurance-locks/) | `UK` | Sold Secure Gold | Pedalsure steps up to mandatory Sold Secure Gold (or Diamond) once insured value reaches £1,000–£1,500+, requiring the frame (not just a quick-release wheel!) to be locked to an immovable object. |
+| [Sundays Insurance (UK)](https://ebike-legal.web-tools-box.com/insurance-locks/) | `UK` | Sold Secure Gold | Sundays UK enforces hardened-steel Sold Secure rated locks scaled by bike tier (Gold/Diamond for ≥£1,500 e-bikes), minimum RRP & receipt proof, and locking the frame to an immovable object. |
+| [ADAC Fahrrad- & E-Bike-Schutz (DE)](https://ebike-legal.web-tools-box.com/de/versicherung-schloss/) | `DE` | Min. EUR 49 Invoice | ADAC Germany requires an independent lock with a proven minimum purchase price of €49 (keep the original invoice!) AND locking the frame to a fixed immovable object (anschließen—a frame-only ring lock voids the claim). |
+| [Alteos/AXA E-Bike-Versicherung (DE)](https://ebike-legal.web-tools-box.com/de/versicherung-schloss/) | `DE` | Min. EUR 45 Invoice | Alteos mandates a lock with a minimum retail value of €45–€50 (invoice kept!) anchoring the e-bike to a fixed object; a standalone Rahmenschloss (frame ring lock) without anchoring outside is explicitly invalid. |
+| [hepster E-Bike-Versicherung (DE)](https://ebike-legal.web-tools-box.com/de/versicherung-schloss/) | `DE` | Min. EUR 50 Invoice | hepster requires securing the frame to an immovable object with a value-appropriate branded security lock (≥€50 VdS/ART-2/Sold Secure recommended with receipt; thin cable locks risk gross-negligence cuts). |
+| [WERTGARANTIE Komplettschutz (DE)](https://ebike-legal.web-tools-box.com/de/versicherung-schloss/) | `DE` | Min. EUR 50 Invoice | WERTGARANTIE requires locking the e-bike to a fixed anchor using an independent security lock (≥€50/VdS/ART class, original invoice kept)—even inside shared apartment basements! |
+| [Assurance VAE France (MAIF/Laka FR/Qover/Sharelock)](https://ebike-legal.web-tools-box.com/fr/assurance-antivol/) | `FR` | FUB 2-Roues / SRA + FNUCI | French VAE insurers enforce a strict 3-part rule: (1) FUB '2 Roues' or SRA certified U-lock/heavy lock (invoice kept); (2) frame attached to a fixed point (point fixe); and (3) mandatory FNUCI anti-theft ID marking (Bicycode/Paravol/Recobike). |
+| [Velosurance/Markel (US E-Bike Policy)](https://ebike-legal.web-tools-box.com/insurance-locks/) | `US` | Sold Secure Gold | Velosurance (Markel) requires locking your e-bike frame to an immovable object away from home with a hardened U-lock or heavy chain—standalone cable locks fail underwriting standards, and claims adjusters look for physical proof of a forcefully defeated lock. |
+
+## Certified Anti-Angle-Grinder & ART / Sold Secure Locks (9 Models)
+
+| Lock Model | Stichting ART | Sold Secure | Anti-Angle-Grinder | Fatbike Frame Fit | Weight | Typical Price |
+|---|---|---|---|---|---|---|
+| **Litelok X1** | `ART-4` | Sold Secure Diamond | Yes | Yes | 1.7 kg | EUR 179 / USD 259 |
+| **Litelok X3** | `ART-4` | Sold Secure Diamond | Yes | Yes | 2.2 kg | EUR 299 / USD 429 |
+| **Hiplok D1000** | `ART-4` | Sold Secure Diamond | Yes | Slim/Std | 1.9 kg | EUR 279 / USD 300 |
+| **Hiplok DX1000** | `ART-4` | Sold Secure Diamond | Yes | Yes | 2.6 kg | EUR 349 / USD 350 |
+| **ABUS Granit XPlus 540** | `ART-3` | Sold Secure Diamond | No | Yes | 1.65 kg | EUR 115 / USD 139 |
+| **ABUS BORDO Granit XPlus 6500** | `ART-2` | Sold Secure Gold | No | Yes | 1.76 kg | EUR 129 / USD 159 |
+| **Kryptonite New York Fahgettaboudit Mini** | `ART-4` | Sold Secure Diamond | No | Slim/Std | 2.06 kg | EUR 129 / USD 143 |
+| **Kryptonite Evolution Series 4 1090 Chain** | `ART-2` | Sold Secure Gold | No | Yes | 2.77 kg | EUR 95 / USD 105 |
+| **AXA Linq 100 (ART-2 Standard)** | `ART-2` | Sold Secure Silver | No | Yes | 2.6 kg | EUR 65 / USD 75 |
 
 ## 12-Jurisdiction Legal Thresholds
 
@@ -85,6 +123,6 @@ Many low-cost e-bike listings advertise *"UL-certified battery cells"*, *"UL-tes
 
 ## Disclaimer & License
 
-Compliance data is compiled from published manufacturer specifications, NRTL certification directories, and statutory texts for informational purposes only — not legal advice. Always confirm local ordinances and frame/battery certification labels before riding or storing an e-bike indoors.
+Compliance and insurance data are compiled from published manufacturer specifications, NRTL/ART/Sold Secure certification directories, and insurer policy booklets for informational purposes only — not legal or insurance advice. Always confirm local ordinances and your exact policy schedule.
 
 MIT License. Last synced: `2026-12-22`.
