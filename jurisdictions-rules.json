@@ -153,7 +153,7 @@
       "requires_en15194_road": true,
       "unlock_crackdown": true,
       "min_age": "No current nationwide minimum for legal 250W e-bikes (national minimum age & helmet rules for fatbikes/youth under active Dutch parliamentary rollout).",
-      "penalty_summary": "\u20ac310\u2013\u20ac320+ base fine for an illegal throttle (gashendel) or failed rollerbank test, stacked fines for no AM licence/no WA insurance, WOK road ban, and permanent confiscation/destruction on repeat or heavily tampered stops.",
+      "penalty_summary": "\u20ac310\u2013\u20ac320+ base fine for an illegal throttle (gashendel) or failed rollerbank test, stacked fines for no AM licence/no WA insurance (up to \u20ac480), and immediate police confiscation (inbeslagname \u2014 unlicensed fatbikes have no licence plate for an RDW WOK status).",
       "detail_url": "https://ebike-legal.web-tools-box.com/laws/netherlands/"
     },
     {
