@@ -208,4 +208,4 @@ Standard `MIK` commuter racks are rated to **15 kg (33 lbs)** and bolt-on `25 kg
 
 Compliance and insurance data are compiled from published manufacturer specifications, NRTL/ART/Sold Secure certification directories, and insurer policy booklets for informational purposes only — not legal or insurance advice. Always confirm local ordinances and your exact policy schedule.
 
-MIT License. Last synced: `2026-12-22`.
+MIT License. Last synced: `2026-12-25`.
